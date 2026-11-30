@@ -1,3 +1,7 @@
+<p align="center"><img src="white-dragon.svg" width="96" alt="White Dragon"></p>
+
+> **White Dragon edition** of [pshenok/server-survival](https://github.com/pshenok/server-survival). Original LICENSE and credits retained.
+
 # Server Survival
 
 ![Gameplay Demo](assets/gameplay.gif)
